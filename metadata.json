@@ -1,0 +1,7 @@
+{
+  "name": "ELOUFIR STORE",
+  "description": "Luxury Tactical Streetwear & Survival Gear. Exclusive high-end apparel collection.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
